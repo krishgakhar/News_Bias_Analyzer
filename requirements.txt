@@ -1,0 +1,7 @@
+# Explainable News Bias Analyzer — dependencies
+# Install with: pip install -r requirements.txt
+
+streamlit>=1.35.0
+
+# All other dependencies (requests, json, re, urllib, subprocess)
+# are part of the Python standard library — no extra install needed.
